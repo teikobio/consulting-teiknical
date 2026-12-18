@@ -2,7 +2,7 @@
 
 ## Time
 
-Most candidates take 1–2 hours to complete this assessment. Please submit within 3 days of starting.
+Candidates are expected to take 1–2 hours to complete this assessment. Please submit within 3 days of starting.
 
 **AI tools are allowed and expected. You're responsible for reviewing and verifying everything you submit.**
 
@@ -13,10 +13,8 @@ The client, Loblaw Bio, is running a clinical trial at three sites (A, B, C). Ea
 ## Getting Started
 
 1. Create your own repo from this template (click "Use this template" on GitHub)
-2. Open it in GitHub Codespaces, or clone it locally with Python 3.11
-3. Run `make setup` to install dependencies
-4. Run `make pipeline` to load data into the database
-5. Run `make outputs` to generate output CSV files
+2. Build a solution to normalize and reconcile all information from the CSVs found in data/
+3. We will run and test your solution using GitHub Codespaces, so it may be helpful to test the same way
 
 ## Target Format
 
@@ -63,7 +61,7 @@ Each site may name and format columns differently from the target format; workin
 
 ## Grading
 
-Graders will run `make setup`, then `make pipeline` and `make outputs`, run both again, then add a new batch file to `data/` and run both again, comparing outputs after each run.
+Graders will run `make setup`, then `make pipeline` and `make outputs`, run both again, then add a grading batch file to `data/` and run both again, comparing outputs after each run.
 
 ## Submission
 
