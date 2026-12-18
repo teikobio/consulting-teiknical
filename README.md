@@ -36,7 +36,7 @@ All fields must be normalized to these formats:
 
 ## Tasks
 
-Design the SQLite schema and ORM models (using SQLAlchemy), write the normalization and validation logic, and build the orchestration so that `make pipeline` and `make outputs` work. You may organize your code however you like as long as those two commands produce the correct results.
+Design the SQLite schema and ORM models (using SQLAlchemy), write the normalization and validation logic, and build the orchestration so that `make pipeline` and `make outputs` work. You're welcome to add files, modules, or directories as needed, as long as everything is orchestrated through `load_data.py` and `generate_outputs.py` via the `make pipeline` and `make outputs` targets.
 
 Each site may name and format columns differently from the target format; working out how each site differs is part of the task.
 
